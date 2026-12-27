@@ -13,11 +13,7 @@
     <td><img src="https://github.com/user-attachments/assets/22742310-7dfb-45ca-8f10-abb8b1ec045a" width="200"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/6de98ade-a7fd-4507-b3d7-5a983a6e95b1" width="200"></td>
-    <td><img src="https://github.com/user-attachments/assets/7269b5ad-fac4-4987-aafd-ad3469cf6903" width="200"></td>
-    <td><img src="https://github.com/user-attachments/assets/3e45150b-6012-4f22-81cd-f700c02ebbbd" width="200"></td>
-    <td><img src="https://github.com/user-attachments/assets/71c70fc9-e617-4834-8bea-7ba94210d9de" width="200"></td>
-    <td><img src="https://github.com/user-attachments/assets/dc039904-ee9e-45dd-98a6-6d0ccb4a9843" width="200"></td>
-
+    <td><img src="https://github.com/user-attachments/assets/f009d0c8-1f3c-4e5e-bc0f-9a66a0d105f4" width="200"></td>
+    <td><img src="https://github.com/user-attachments/assets/720be04f-c59b-4aab-8dc8-5ce49c7ce079" width="200"></td>
   </tr>
 </table>
